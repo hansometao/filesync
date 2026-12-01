@@ -250,3 +250,7 @@ CLI 无头入口（--list / --sync 退出码 0/1/2/3 与异常状态落盘）、
 Linux/macOS 注册文件读写与反注册、Windows 分支在非 Windows 上优雅失败）、
 重构回归（scanner 拆分行为不变、对话框纯校验函数、备份命名唯一性、有界 join、
 UI 弹窗守卫与 App 混入结构/MRO 解析身份）。
+
+## 版权
+
+© 2026 handsometao。本软件版权归 handsometao 所有，保留所有权利（详见 [LICENSE](LICENSE)）。
